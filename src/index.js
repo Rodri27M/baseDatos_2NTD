@@ -21,9 +21,9 @@ app.use(express.json());
 // Conexión a la base de datos
 mongoose
     .connect(process.env.MONGODB_URI)
-    .then(() => console.log("✅ Conexión exitosa a MongoDB"))
+    .then(() => console.log("Conexión exitosa a MongoDB"))
     .catch((error) => {
-        console.log("❌ Error de conexión a MongoDB:", error.message);
+        console.log("Error de conexión a MongoDB:", error.message);
     });
 
 // Importar y usar rutas
@@ -37,5 +37,5 @@ app.get("/", (req, res) => {
 
 // Conexión al puerto
 app.listen(port, () => {
-    console.log(`🚀 Servidor ejecutándose en puerto ${port}`);
+    console.log(`Servidor ejecutándose en puerto ${port}`);
 });
